@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://askscienceacademy300-web.github.io/sitemap.xml
